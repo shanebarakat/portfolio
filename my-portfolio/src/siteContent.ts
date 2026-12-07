@@ -38,7 +38,7 @@ export const HOME = {
     { label: 'Polarity', href: 'https://polarity.cc' },
     { label: 'Wander', href: 'https://www.wander.com' },
   ],
-  manifesto: `I'm passionate about building agents and post-training research. The field moves fast and I find that exciting. My take on the future is that the frontier era is almost over, the moat is drying up, and the models that define what comes next will be open-source and built through RL, not gated behind a handful of labs. I want to work on systems that improve from their own experience instead of waiting on the next release.`,
+  manifesto: `I'm passionate about building agents and post-training research. The field moves fast and I find that exciting. I want to work on systems that improve from their own experience instead of waiting on the next release.`,
 };
 
 export const SOCIALS: SocialLink[] = [
